@@ -1,9 +1,9 @@
 import * as Lucide from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const Github = Lucide.Github;
-const Linkedin = Lucide.Linkedin;
-const Twitter = Lucide.Twitter;
+const Globe = Lucide.Globe;
+const Link = Lucide.Link;
+const X = Lucide.X;
 const Mail = Lucide.Mail;
 const ChevronRight = Lucide.ChevronRight;
 
@@ -37,9 +37,9 @@ const navGroups = [
 ];
 
 const socials = [
-  { icon: <Github className="w-5 h-5" />, href: "#" },
-  { icon: <Linkedin className="w-5 h-5" />, href: "#" },
-  { icon: <Twitter className="w-5 h-5" />, href: "#" },
+  { icon: <Globe className="w-5 h-5" />, href: "#" },
+  { icon: <Link className="w-5 h-5" />, href: "#" },
+  { icon: <X className="w-5 h-5" />, href: "#" },
 ];
 
 export function Footer() {

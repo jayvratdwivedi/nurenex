@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { Moon, Sun } from "lucide-react";
+import { motion } from "motion/react";
 import { cn } from "@/lib/utils";
 
 export function ThemeToggle() {
@@ -32,8 +33,9 @@ export function ThemeToggle() {
   };
 
   return (
-    <button
+    <motion.button
       onClick={toggle}
+      whileTap={{ scale: 0.9 }}
       className={cn(
         "inline-flex shrink-0 items-center justify-center rounded-md border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:ring-3 focus-visible:ring-[var(--ring)]/50 active:not-aria-[haspopup]:translate-y-px",
         "bg-secondary text-secondary-foreground hover:bg-muted hover:text-foreground",
@@ -42,7 +44,13 @@ export function ThemeToggle() {
       aria-label="Toggle theme"
       aria-pressed={isDark}
     >
-      {isDark ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
-    </button>
+      <motion.div
+        animate={{ rotate: isDark ? 90 : 0, scale: [1, 1.15, 1] }}
+        transition={{ type: "spring", stiffness: 400, damping: 17 }}
+        className="w-5 h-5"
+      >
+        {isDark ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
+      </motion.div>
+    </motion.button>
   );
 }
