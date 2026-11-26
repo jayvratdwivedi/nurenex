@@ -1,0 +1,46 @@
+﻿---
+import Layout from "../../layouts/Layout.astro";
+
+export const prerender = true;
+---
+<Layout title="Software Consulting — Nurenex" description="Software architecture consulting, technology consulting, legacy modernization, third-party integrations, software maintenance, and technical support from Nurenex.">
+	<section class="border-y border-[var(--border)] bg-background/50">
+		<div class="mx-auto max-w-3xl px-6 py-20 md:py-32">
+			<h1 class="text-5xl font-light tracking-tight text-foreground md:text-6xl">Software Consulting</h1>
+			<p class="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
+				Architecture consulting, legacy modernization, third-party integrations,
+				and ongoing maintenance and support.
+			</p>
+			<div class="mt-12 grid md:grid-cols-2 gap-8">
+				<div class="space-y-6">
+					<h2 class="text-xl font-medium text-foreground">What we offer</h2>
+					<ul class="space-y-3 text-sm text-muted-foreground leading-relaxed">
+						<li>Software architecture consulting</li>
+						<li>Technology consulting</li>
+						<li>Legacy software modernization</li>
+						<li>Third-party integrations</li>
+						<li>Software maintenance</li>
+						<li>Technical support</li>
+						<li>Application optimization</li>
+						<li>Ongoing development and enhancements</li>
+					</ul>
+				</div>
+				<div class="bg-[#0d253d] rounded-xl border border-[#e3e8ee]/30 p-8 text-white">
+					<h2 class="text-lg font-medium text-white mb-4">Example stack</h2>
+					<div class="flex flex-wrap gap-2">
+						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Git</span>
+						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">GitHub</span>
+						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Docker</span>
+						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Cloud technologies</span>
+						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Databases</span>
+						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">REST APIs</span>
+					</div>
+				</div>
+			</div>
+			<div class="mt-12 flex gap-4">
+				<a href="/contact" class="inline-flex items-center justify-center rounded-lg border border-transparent bg-primary text-primary-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-primary/90">Start a Project</a>
+				<a href="/services" class="inline-flex items-center justify-center rounded-lg border border-[var(--border)] bg-background text-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-accent">All Services</a>
+			</div>
+		</div>
+	</section>
+</Layout>

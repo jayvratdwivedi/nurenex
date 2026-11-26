@@ -1,0 +1,38 @@
+---
+const tech = {
+  Frontend: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Astro", "Tailwind CSS"],
+  Backend: ["Java", "Spring", "Spring Boot", "Node.js", "REST APIs"],
+  Mobile: ["Android", "iOS", "Cross-platform development"],
+  "AI & Data": ["Python", "Machine Learning", "Data Analytics", "AI integrations"],
+  "Infrastructure & Tools": ["Git", "GitHub", "Docker", "Cloud technologies", "Databases"],
+};
+---
+<section class="border-y border-[var(--border)] bg-background">
+	<div class="mx-auto max-w-7xl px-6 py-20 md:py-32">
+		<div class="text-center mb-16">
+			<h2 class="text-4xl font-light tracking-tight text-foreground md:text-5xl">
+				Technology stack
+			</h2>
+			<p class="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+				Tools chosen for long-term support, hiring ease, and
+				reliability — not hype.
+			</p>
+		</div>
+		<div class="grid md:grid-cols-3 gap-8">
+			{Object.entries(tech).map(([category, items]) => (
+				<div class="p-8 rounded-xl border border-[var(--border)] bg-card">
+					<h3 class="text-lg font-medium text-foreground mb-6">
+						{category}
+					</h3>
+					<div class="flex flex-wrap gap-3">
+						{items.map((item) => (
+							<span class="px-4 py-2 rounded-lg border border-[var(--border)] bg-background text-sm text-foreground/90">
+								{item}
+							</span>
+						))}
+					</div>
+				</div>
+			))}
+		</div>
+	</div>
+</section>

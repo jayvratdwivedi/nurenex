@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/sections/Hero.astro";
+import Capabilities from "../components/sections/Capabilities.astro";
+import Services from "../components/sections/Services.astro";
+import WhyChooseNurenex from "../components/sections/WhyChooseNurenex.astro";
+import Process from "../components/sections/Process.astro";
+import TechStack from "../components/sections/TechStack.astro";
+import Solutions from "../components/sections/Solutions.astro";
+import CTA from "../components/sections/CTA.astro";
+
+export const prerender = true;
+---
+<Layout title="Nurenex — Digital Solutions & Software Engineering" description="Nurenex builds digital products, software systems, and automated solutions that help businesses move forward.">
+	<Hero />
+	<Capabilities />
+	<Services />
+	<WhyChooseNurenex />
+	<Process />
+	<TechStack />
+	<Solutions />
+	<CTA />
+</Layout>

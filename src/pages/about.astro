@@ -1,0 +1,52 @@
+﻿---
+import Layout from "../layouts/Layout.astro";
+
+export const prerender = true;
+---
+<Layout title="About — Nurenex" description="About Nurenex: a technology and software development company helping businesses transform ideas into powerful digital products.">
+	<section class="border-y border-[var(--border)] bg-background/50">
+		<div class="mx-auto max-w-3xl px-6 py-20 md:py-32">
+			<h1 class="text-5xl font-light tracking-tight text-foreground md:text-6xl">About Nurenex</h1>
+			<p class="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
+				Nurenex is a technology and software development company that helps
+				businesses transform ideas into powerful digital products, software
+				systems, and automated solutions.
+			</p>
+			<div class="mt-12 space-y-10">
+				<div>
+					<h2 class="text-xl font-medium text-foreground mb-4">What we do</h2>
+					<p class="text-muted-foreground leading-relaxed max-w-xl">
+						We work across software engineering, web technologies,
+						enterprise applications, mobile development, artificial
+						intelligence, automation, and custom integrations. We provide
+						both custom software development services and technology
+						solutions.
+					</p>
+				</div>
+				<div>
+					<h2 class="text-xl font-medium text-foreground mb-4">Our approach</h2>
+					<p class="text-muted-foreground leading-relaxed max-w-xl">
+						We start from your objectives and constraints, not from a
+						template. Every architecture decision maps to a business
+						outcome. We build software with clean architecture, typed code,
+						automated tests, and maintainable systems — designed to be
+						understood and extended by your team.
+					</p>
+				</div>
+				<div>
+					<h2 class="text-xl font-medium text-foreground mb-4">Our capabilities</h2>
+					<p class="text-muted-foreground leading-relaxed max-w-xl">
+						From powerful web platforms and enterprise software to mobile
+						applications, AI-driven solutions, and intelligent automation,
+						Nurenex builds technology that helps businesses move forward —
+						from concept through deployment and ongoing support.
+					</p>
+				</div>
+			</div>
+			<div class="mt-16 flex gap-4">
+				<a href="/contact" class="inline-flex items-center justify-center rounded-lg border border-transparent bg-primary text-primary-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-primary/90">Start a Project</a>
+				<a href="/services" class="inline-flex items-center justify-center rounded-lg border border-[var(--border)] bg-background text-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-accent">Explore Services</a>
+			</div>
+		</div>
+	</section>
+</Layout>
