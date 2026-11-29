@@ -1,62 +1,13 @@
 ---
-const services = [
-  {
-    id: "web-development",
-    title: "Web Development",
-    description:
-      "Custom websites, SaaS platforms, web applications, e-commerce, and full-stack systems built for performance and scale.",
-    href: "/services/web-development",
-    capabilities: ["Custom websites", "SaaS platforms", "APIs", "Full-stack apps"],
-  },
-  {
-    id: "enterprise-software",
-    title: "Enterprise Software",
-    description:
-      "ERP, CRM, and business management systems that unify operations and scale with your organization.",
-    href: "/services/enterprise-software",
-    capabilities: ["ERP solutions", "CRM development", "Business process automation"],
-  },
-  {
-    id: "mobile-development",
-    title: "Mobile Applications",
-    description:
-      "iOS, Android, and cross-platform mobile apps with native performance and clean user experiences.",
-    href: "/services/mobile-development",
-    capabilities: ["iOS", "Android", "Cross-platform", "Enterprise mobile"],
-  },
-  {
-    id: "ai-ml",
-    title: "AI & Machine Learning",
-    description:
-      "AI-powered applications, intelligent automation, chatbots, and data analytics built into your software.",
-    href: "/services/ai-ml",
-    capabilities: ["AI applications", "ML solutions", "Chatbots", "Data analytics"],
-  },
-  {
-    id: "bot-development",
-    title: "Bot Development",
-    description:
-      "Telegram, Discord, and custom automation bots that manage communities, moderate, and deliver alerts.",
-    href: "/services/bot-development",
-    capabilities: ["Telegram bots", "Discord bots", "Automation bots", "API integrations"],
-  },
-  {
-    id: "software-consulting",
-    title: "Software Consulting",
-    description:
-      "Architecture consulting, legacy modernization, third-party integrations, and ongoing maintenance.",
-    href: "/services/software-consulting",
-    capabilities: ["Architecture", "Modernization", "Integrations", "Maintenance"],
-  },
-];
+import { services } from "@/data";
 ---
 <section class="px-6 py-20 md:py-32">
 	<div class="mx-auto max-w-7xl">
 		<div class="text-center mb-16">
-			<h2 class="text-4xl font-light tracking-tight text-foreground md:text-5xl">
+			<h2 class="display-xl text-foreground md:text-[56px]">
 				Everything you need to build, scale, and innovate.
 			</h2>
-			<p class="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+			<p class="mt-4 body-lg text-muted-foreground max-w-2xl mx-auto">
 				Organized into focused categories so you can find the right
 				capability for your project — without the catalogue feel.
 			</p>
@@ -64,25 +15,25 @@ const services = [
 
 		<div class="grid md:grid-cols-3 gap-6">
 			{services.map((service) => (
-				<div class="p-6 rounded-xl border border-[var(--border)] bg-card hover:border-primary/50 transition-colors">
-					<h3 class="text-xl font-medium text-foreground mb-2">
+				<div class="card-feature-light">
+					<h3 class="heading-lg text-foreground mb-2">
 						{service.title}
 					</h3>
-					<p class="text-sm text-muted-foreground leading-relaxed mb-4">
+					<p class="body-md text-muted-foreground leading-relaxed mb-4">
 						{service.description}
 					</p>
 					<div class="flex flex-wrap gap-2 mb-6">
 						{service.capabilities.map((cap) => (
-							<span class="px-3 py-1.5 rounded-full border border-[var(--border)] text-xs font-medium bg-indigo-50/20 text-indigo-700">
+							<span class="pill-tag-soft">
 								{cap}
 							</span>
 						))}
 					</div>
 					<a
 						href={service.href}
-						class="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline transition-colors"
+						class="link-on-light text-sm"
 					>
-						Learn more <span class="text-xs">→</span>
+						Learn more →
 					</a>
 				</div>
 			))}

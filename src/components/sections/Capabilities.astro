@@ -1,41 +1,13 @@
 ---
-import { ArrowUpRight } from "lucide-react";
-
-const capabilities = [
-  {
-    title: "Custom Software Engineering",
-    description:
-      "Tailored software built around your business requirements — from concept through deployment and ongoing support.",
-  },
-  {
-    title: "Enterprise Solutions",
-    description:
-      "Scalable business applications, ERPs, and CRMs that unify operations and grow with your organization.",
-  },
-  {
-    title: "Web & Mobile Applications",
-    description:
-      "Responsive web platforms and native mobile apps that deliver great experiences on every device.",
-  },
-  {
-    title: "AI & Intelligent Automation",
-    description:
-      "Machine learning, AI assistants, and workflow automation that reduce manual work and surface insights.",
-  },
-  {
-    title: "API & System Integrations",
-    description:
-      "Secure connections between your systems, third-party services, and data sources for seamless flow.",
-  },
-];
+import { capabilities } from "@/data";
 ---
-<section class="border-y border-[var(--border)] bg-background/50">
+<section class="border-y border-[var(--border)] bg-canvas-soft">
 	<div class="mx-auto max-w-7xl px-6 py-20 md:py-32">
 		<div class="grid md:grid-cols-3 gap-8">
 			{capabilities.map((cap) => (
-				<div class="p-8 rounded-xl border border-[var(--border)] bg-card hover:border-primary/50 transition-colors">
-					<h3 class="text-lg font-medium text-foreground">{cap.title}</h3>
-					<p class="mt-3 text-sm text-muted-foreground leading-relaxed">
+				<div class="card-feature-light">
+					<h3 class="heading-sm text-foreground">{cap.title}</h3>
+					<p class="mt-3 body-md text-muted-foreground leading-relaxed">
 						{cap.description}
 					</p>
 				</div>

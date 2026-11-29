@@ -1,28 +1,12 @@
 ---
 import { ThemeToggle } from "@/components/ThemeToggle";
-const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/services", label: "Services", hasDropdown: true },
-  { href: "/solutions", label: "Solutions" },
-  { href: "/technologies", label: "Technologies" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
-];
-
-const servicesDropdown = [
-  { href: "/services/web-development", label: "Web Development" },
-  { href: "/services/enterprise-software", label: "Enterprise Software" },
-  { href: "/services/mobile-development", label: "Mobile Development" },
-  { href: "/services/ai-ml", label: "AI & Machine Learning" },
-  { href: "/services/bot-development", label: "Bot Development" },
-  { href: "/services/software-consulting", label: "Software Consulting" },
-];
+import { navLinks, servicesDropdown, site } from "@/data";
 ---
 <nav class="sticky top-0 z-50 border-b border-[var(--border)] bg-background/95 backdrop-blur supports-[backdrop-blur]:bg-background/80">
 	<div class="relative">
 		<div class="flex items-center justify-between px-6 py-4 mx-auto max-w-7xl">
 			<div class="flex items-center gap-2">
-				<span class="text-xl font-bold tracking-tight text-foreground">Nurenex</span>
+				<span class="text-xl font-bold tracking-tight text-foreground">{site.name}</span>
 			</div>
 
 			<div class="hidden md:flex items-center gap-8 text-sm font-medium">
@@ -47,7 +31,7 @@ const servicesDropdown = [
 				))}
 				<div class="ml-4 flex items-center gap-3">
 					<ThemeToggle client:load />
-					<a href="/contact" class="rounded-lg border border-transparent bg-primary text-primary-foreground px-4 py-1.5 text-sm font-medium transition-colors hover:bg-primary/90">Let's Talk</a>
+					<a href="/contact" class="btn-primary-pill px-4 py-2 text-sm">Let's Talk</a>
 				</div>
 			</div>
 
@@ -72,7 +56,7 @@ const servicesDropdown = [
 				))}
 				<div class="border-t border-[var(--border)] pt-4 mt-4 space-y-3">
 					<ThemeToggle client:load className="w-full" />
-					<a href="/contact" class="block py-3 px-2 rounded-md text-sm font-medium text-primary-foreground bg-primary text-center hover:bg-primary/90 w-full">Let's Talk</a>
+					<a href="/contact" class="btn-primary-pill w-full justify-center py-3">Let's Talk</a>
 				</div>
 			</div>
 		</div>

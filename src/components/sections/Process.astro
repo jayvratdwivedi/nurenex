@@ -1,66 +1,29 @@
 ---
-const stages = [
-  {
-    step: "01",
-    title: "Discover",
-    description:
-      "Understand the business, objectives, requirements, and challenges.",
-  },
-  {
-    step: "02",
-    title: "Strategize",
-    description:
-      "Define the architecture, technology stack, and implementation roadmap.",
-  },
-  {
-    step: "03",
-    title: "Design",
-    description: "Create intuitive user experiences and thoughtful interfaces.",
-  },
-  {
-    step: "04",
-    title: "Develop",
-    description:
-      "Build reliable, scalable, and maintainable software.",
-  },
-  {
-    step: "05",
-    title: "Deliver",
-    description: "Test, optimize, deploy, and launch the solution.",
-  },
-  {
-    step: "06",
-    title: "Evolve",
-    description: "Maintain, improve, and scale the product as requirements grow.",
-  },
-];
+import { processStages } from "@/data";
 ---
-<section class="border-y border-[var(--border)] bg-background/50">
+<section class="border-y border-[var(--border)] bg-canvas-soft">
 	<div class="mx-auto max-w-7xl px-6 py-20 md:py-32">
 		<div class="text-center mb-16">
-			<h2 class="text-4xl font-light tracking-tight text-foreground md:text-5xl">
+			<h2 class="display-xl text-foreground md:text-[56px]">
 				Our approach to building software
 			</h2>
-			<p class="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+			<p class="mt-4 body-lg text-muted-foreground max-w-2xl mx-auto">
 				A disciplined, repeatable process — adapted to the shape of
 				every project.
 			</p>
 		</div>
-		<div class="relative">
-			<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-[var(--border)]" />
-			<div class="grid md:grid-cols-6 gap-6 items-start">
-				{stages.map((stage) => (
-					<div class="text-center space-y-4">
-						<div class="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-card mx-auto text-sm font-medium text-foreground">
-							{stage.step}
-						</div>
-						<h3 class="text-lg font-medium text-foreground">{stage.title}</h3>
-						<p class="text-sm text-muted-foreground leading-relaxed">
-							{stage.description}
-						</p>
+		<div class="grid md:grid-cols-6 gap-6 items-start">
+			{processStages.map((stage) => (
+				<div class="text-center space-y-4">
+					<div class="flex h-10 w-10 items-center justify-center rounded-pill border border-[var(--border)] bg-background mx-auto caption text-foreground">
+						{stage.step}
 					</div>
-				))}
-			</div>
+					<h3 class="heading-sm text-foreground">{stage.title}</h3>
+					<p class="body-md text-muted-foreground leading-relaxed">
+						{stage.description}
+					</p>
+				</div>
+			))}
 		</div>
 	</div>
 </section>

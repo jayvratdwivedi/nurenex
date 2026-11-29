@@ -1,56 +1,25 @@
 ---
-const reasons = [
-  {
-    title: "Solutions tailored to business requirements",
-    description:
-      "We start from your objectives and constraints, not from a template. Every architecture decision maps to a business outcome.",
-  },
-  {
-    title: "Engineering-first approach",
-    description:
-      "Clean architecture, typed code, automated tests, and maintainable systems — built to be understood and extended by your team.",
-  },
-  {
-    title: "Scalable and maintainable architecture",
-    description:
-      "Systems designed to grow with your traffic, your data, and your team — without a rewrite every time you scale.",
-  },
-  {
-    title: "Modern technology stack",
-    description:
-      "Web, mobile, backend, AI, and automation tooling chosen for long-term support and hiring ease, not hype.",
-  },
-  {
-    title: "Focus on performance and reliability",
-    description:
-      "Fast load times, high availability, and observability so your product stays up and responsive under load.",
-  },
-  {
-    title: "End-to-end development support",
-    description:
-      "From discovery and design through delivery and ongoing evolution, we stay partnered with you after launch.",
-  },
-];
+import { whyChooseNurenex } from "@/data";
 ---
 <section class="border-y border-[var(--border)] bg-background">
 	<div class="mx-auto max-w-7xl px-6 py-20 md:py-32">
 		<div class="text-center mb-16">
-			<h2 class="text-4xl font-light tracking-tight text-foreground md:text-5xl">
+			<h2 class="display-xl text-foreground md:text-[56px]">
 				More than development. A technology partner.
 			</h2>
-			<p class="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+			<p class="mt-4 body-lg text-muted-foreground max-w-2xl mx-auto">
 				We build software the way we’d want it built for our own
 				business: reliable, scalable, and easy to work with.
 			</p>
 		</div>
 		<div class="grid md:grid-cols-3 gap-8">
-			{reasons.map((reason, i) => (
-				<div class="p-8 rounded-xl border border-[var(--border)] bg-card">
-					<div class="w-8 h-8 rounded-full border border-[var(--border)] bg-background flex items-center justify-center text-sm font-medium text-foreground mb-6">
+			{whyChooseNurenex.map((reason, i) => (
+				<div class="card-feature-light">
+					<div class="w-8 h-8 rounded-pill border border-[var(--border)] bg-canvas-soft flex items-center justify-center caption text-foreground mb-6">
 						{i + 1}
 					</div>
-					<h3 class="text-lg font-medium text-foreground">{reason.title}</h3>
-					<p class="mt-3 text-sm text-muted-foreground leading-relaxed">
+					<h3 class="heading-sm text-foreground">{reason.title}</h3>
+					<p class="mt-3 body-md text-muted-foreground leading-relaxed">
 						{reason.description}
 					</p>
 				</div>

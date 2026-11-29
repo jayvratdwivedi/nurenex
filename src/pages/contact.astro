@@ -1,5 +1,6 @@
 ﻿---
 import Layout from "../layouts/Layout.astro";
+import { site, services, footer } from "@/data";
 
 export const prerender = true;
 ---
@@ -17,9 +18,9 @@ export const prerender = true;
 					<div class="mt-10 space-y-6">
 						<div class="flex items-start gap-3">
 							<svg class="w-5 h-5 mt-0.5 text-muted-foreground shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8l-5-4a1 1 0 00-1 0l-5 4z"/></svg>
-							<p class="text-sm text-muted-foreground">hello@nurenex.com</p>
+							<p class="text-sm text-muted-foreground">{site.email}</p>
 						</div>
-						<p class="text-xs text-muted-foreground">Placeholder contact details — configure before launch.</p>
+						<p class="text-xs text-muted-foreground">{footer.contactNote}</p>
 					</div>
 				</div>
 				<form id="contact-form" class="space-y-6" novalidate>
@@ -43,12 +44,9 @@ export const prerender = true;
 						<div>
 							<label for="service" class="block text-sm font-medium text-foreground mb-1">Service Required</label>
 							<select id="service" class="w-full rounded-lg border border-[var(--border)] bg-background text-foreground px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
-								<option value="web-development">Web Development</option>
-								<option value="enterprise-software">Enterprise Software</option>
-								<option value="mobile-development">Mobile Development</option>
-								<option value="ai-ml">AI & Machine Learning</option>
-								<option value="bot-development">Bot Development</option>
-								<option value="software-consulting">Software Consulting</option>
+								{services.map((s) => (
+									<option value={s.id}>{s.title}</option>
+								))}
 								<option value="other">Other</option>
 							</select>
 						</div>

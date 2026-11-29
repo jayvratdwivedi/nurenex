@@ -1,34 +1,7 @@
 ---
-	const navGroups = [
-	  {
-	    title: "Services",
-	    items: [
-	      { label: "Web Development", href: "/services/web-development" },
-	      { label: "Enterprise Software", href: "/services/enterprise-software" },
-	      { label: "Mobile Development", href: "/services/mobile-development" },
-	      { label: "AI & Machine Learning", href: "/services/ai-ml" },
-	      { label: "Bot Development", href: "/services/bot-development" },
-	      { label: "Software Consulting", href: "/services/software-consulting" },
-	    ],
-	  },
-	  {
-	    title: "Company",
-	    items: [
-	      { label: "About", href: "/about" },
-	      { label: "Technologies", href: "/technologies" },
-	      { label: "Contact", href: "/contact" },
-	    ],
-	  },
-	  {
-	    title: "Legal",
-	    items: [
-	      { label: "Privacy Policy", href: "#" },
-	      { label: "Terms and Conditions", href: "#" },
-	    ],
-	  },
-	];
+import { footer, footerNavGroups, site } from "@/data";
 
-	const year = new Date().getFullYear();
+const year = new Date().getFullYear();
 ---
 <footer class="border-t border-[var(--border)] bg-background pb-12 md:pb-16">
 	<div class="mx-auto max-w-7xl">
@@ -36,19 +9,18 @@
 			<div class="space-y-6 md:w-1/3">
 				<div class="flex items-center gap-2">
 					<span class="text-xl font-bold tracking-tight text-foreground">
-						Nurenex
+						{footer.company.name}
 					</span>
 				</div>
 				<p class="text-sm text-muted-foreground leading-relaxed max-w-xs">
-					We build digital products, software systems, and automated
-					solutions that help businesses move forward.
+					{footer.company.description}
 				</p>
 				<div class="flex items-center gap-4">
 					<a href="#" class="rounded-md p-1.5 text-muted-foreground hover:text-foreground transition-colors" aria-label="GitHub">
-						<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C-4.422 18.01 3.406 18.8 3.406 18.8c-0.872-1.13-0.08-1.426-0.08-1.426 1.118-0.078 1.444-0.097 1.444-0.097 1.253 0.14 1.923 0.735 1.923 0.735 1.923 1.086 1.923 1.678 1.923 1.678 1.607 2.513 6.114 1.79 8.205 1.365 0.261-0.66 0.515-1.314 0.776-1.613-2.664-0.302-5.466-1.332-5.466-5.93 0-1.311 0.469-2.381 1.236-3.221-0.124-0.303-0.535-1.524 0.117-3.176 0 0 1.008-0.322 3.301 1.23.957-0.266 1.983-0.399 3.003-0.404 1.02.005 2.047 0.138 3.006 0.404 2.291-1.552 3.297-1.23 3.297-1.23 0.653 1.653 0.242 2.874 0.118 3.176 0.768 0.84 1.236 1.91 1.236 3.221 0 4.609-2.807 5.624-5.479 5.921 0.433 0.381 0.848 0.797 1.219 1.289 0.18 0.429 0.27 0.902 0.27 1.849 0 1.336-0.015 2.414-0.015 2.745 0 0.32 0.22 0.693 0.823 0.577 4.765-1.585 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+						<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385 .6 .113 .82-.258 .82-.577 0-.285-.01-1.04-.015-2.04-3.338 .724-4.042-1.61-4.042-1.61C-4.422 18.01 3.406 18.8 3.406 18.8c-.872-1.13-.08-1.426-.08-1.426 1.118-.078 1.444-.097 1.444-.097 1.253 0 .14 1.923 .735 1.923 .735 1.923 1.086 1.923 1.678 1.923 1.678 1.607 2.513 6.114 1.79 8.205 1.365 .261-.66 .515-1.314 .776-1.613-2.664-.302-5.466-1.332-5.466-5.93 0-1.311 .469-2.381 1.236-3.221-.124-.303-.535-1.524 .117-3.176 0 0 1.008-.322 3.301 1.23 .957-.266 1.983-.399 3.003-.404 1.02 .005 2.047 .138 3.006 .404 2.291-1.552 3.297-1.23 3.297-1.23 .653 1.653 .242 2.874 .118 3.176 .768 .84 1.236 1.91 1.236 3.221 0 4.609-2.807 5.624-5.479 5.921 .433 .381 .848 .797 1.219 1.289 .18 .429 .27 .902 .27 1.849 0 1.336-.015 2.414-.015 2.745 0 .32 .22 .693 .823 .577 4.765-1.585 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
 					</a>
 					<a href="#" class="rounded-md p-1.5 text-muted-foreground hover:text-foreground transition-colors" aria-label="LinkedIn">
-						<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s0.784-1.764 1.75-1.764 1.75 0.79 1.75 1.764-0.784 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+						<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75 .79 1.75 1.764-.784 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
 					</a>
 					<a href="#" class="rounded-md p-1.5 text-muted-foreground hover:text-foreground transition-colors" aria-label="Twitter">
 						<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -57,7 +29,7 @@
 			</div>
 
 			<div class="grid grid-cols-2 gap-8 md:grid-cols-3 md:max-w-[36rem]">
-				{navGroups.map((group) => (
+				{footerNavGroups.map((group) => (
 					<div class="space-y-4">
 						<div class="flex items-center justify-between">
 							<h3 class="text-xs font-semibold tracking-wider uppercase text-muted-foreground">
@@ -86,12 +58,12 @@
 					<li class="flex items-start gap-3">
 						<svg class="w-4 h-4 mt-1 text-muted-foreground shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8l-5-4a1 1 0 00-1 0l-5 4z"/></svg>
 						<p class="text-sm text-foreground/85">
-							hello<span class="text-muted-foreground">@</span>nurenex.com
+							hello<span class="text-muted-foreground">@</span>{footer.contactEmail}
 						</p>
 					</li>
 				</ul>
 				<p class="text-xs text-muted-foreground">
-					Placeholder contact details — configure before launch.
+					{footer.contactNote}
 				</p>
 			</div>
 		</div>
@@ -99,7 +71,7 @@
 		<div class="mt-16 px-6 pt-8 md:pt-16 border-t border-[var(--border)] pb-6">
 			<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
 				<p class="text-xs text-muted-foreground">
-					© {year} Nurenex. All rights reserved.
+					© {year} {footer.company.name}. All rights reserved.
 				</p>
 				<div class="flex items-center gap-6 text-xs text-muted-foreground">
 					<a href="#" class="hover:text-foreground transition-colors">Privacy Policy</a>

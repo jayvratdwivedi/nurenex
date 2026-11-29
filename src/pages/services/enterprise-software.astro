@@ -1,7 +1,9 @@
 ﻿---
 import Layout from "../../layouts/Layout.astro";
+import { services } from "@/data";
 
 export const prerender = true;
+const stack = services.find((s) => s.id === "enterprise-software")?.stack;
 ---
 <Layout title="Enterprise Software — Nurenex" description="Enterprise application development, ERP, CRM, business management systems, and scalable backend systems from Nurenex.">
 	<section class="border-y border-[var(--border)] bg-background/50">
@@ -30,19 +32,17 @@ export const prerender = true;
 				<div class="bg-[#0d253d] rounded-xl border border-[#e3e8ee]/30 p-8 text-white">
 					<h2 class="text-lg font-medium text-white mb-4">Example stack</h2>
 					<div class="flex flex-wrap gap-2">
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Java</span>
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Spring</span>
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Spring Boot</span>
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Node.js</span>
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">REST APIs</span>
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">PostgreSQL</span>
-						<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">Docker</span>
+						{stack.map((item) => (
+							<span class="px-3 py-1 rounded border border-white/10 bg-white/5 text-xs">
+								{item}
+							</span>
+						))}
 					</div>
 				</div>
 			</div>
 			<div class="mt-12 flex gap-4">
-				<a href="/contact" class="inline-flex items-center justify-center rounded-lg border border-transparent bg-primary text-primary-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-primary/90">Start a Project</a>
-				<a href="/services" class="inline-flex items-center justify-center rounded-lg border border-[var(--border)] bg-background text-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-accent">All Services</a>
+				<a href="/contact" class="btn-primary-pill px-8 py-3">Start a Project</a>
+				<a href="/services" class="btn-secondary px-8 py-3">All Services</a>
 			</div>
 		</div>
 	</section>

@@ -1,13 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap");
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/geist";
+
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-    --font-sans: 'Geist Variable', sans-serif;
-    --font-heading: 'Geist Variable', sans-serif;
+    --font-sans: 'Inter', 'SF Pro Display', system-ui, -apple-system, sans-serif;
+    --font-heading: 'Inter', 'SF Pro Display', system-ui, -apple-system, sans-serif;
     --radius: 0.5rem;
     /* Sticky navbar height; used by the hero to fit the initial viewport */
     --navbar-height: 81px;
@@ -31,9 +32,9 @@
     --color-input: var(--input);
     --color-ring: var(--ring);
 
-    /* Nurenex light theme (canvas = white, ink = deep navy, primary = indigo) */
+    /* Nurenex design system (per DESIGN.md): canvas white, ink deep navy, primary indigo */
     --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0 / 0.9); /* #0d253d-ish deep navy */
+    --foreground: oklch(0.145 0 0 / 0.9); /* #0d253d deep navy */
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.145 0 0);
     --popover: oklch(1 0 0);
@@ -126,5 +127,161 @@
     }
     .tnum {
         font-feature-settings: "tnum";
+    }
+    /* Display tiers at weight 300 with negative tracking (design signature) */
+    .display-xxl { @apply text-[56px] font-light leading-[1.05] tracking-[-1.4px]; }
+    .display-xl { @apply text-[48px] font-light leading-[1.15] tracking-[-0.96px]; }
+    .display-lg { @apply text-[32px] font-light leading-[1.1] tracking-[-0.64px]; }
+    .display-md { @apply text-[26px] font-light leading-[1.12] tracking-[-0.26px]; }
+    .heading-lg { @apply text-[22px] font-light leading-[1.1] tracking-[-0.22px]; }
+    .heading-md { @apply text-[20px] font-light leading-[1.4] tracking-[-0.2px]; }
+    .heading-sm { @apply text-[18px] font-light leading-[1.4] tracking-[normal]; }
+    .body-lg { @apply text-[16px] font-light leading-[1.4]; }
+    .body-md { @apply text-[15px] font-light leading-[1.4]; }
+    .body-tabular { @apply text-[14px] font-light leading-[1.4] tracking-[-0.42px]; font-feature-settings: "tnum"; }
+    .button-md { @apply text-[16px] font-normal leading-1; }
+    .button-sm { @apply text-[14px] font-normal leading-1; }
+    .caption { @apply text-[13px] font-normal leading-[1.4] tracking-[-0.39px]; font-feature-settings: "tnum"; }
+    .micro { @apply text-[11px] font-light leading-[1.4]; }
+    .micro-cap { @apply text-[10px] font-normal leading-[1.15] tracking-[0.1px] uppercase; }
+
+    /* Border radius scale */
+    .rounded-xs { border-radius: 4px; }
+    .rounded-sm { border-radius: 6px; }
+    .rounded-md { border-radius: 8px; }
+    .rounded-lg { border-radius: 12px; }
+    .rounded-xl { border-radius: 16px; }
+    .rounded-pill { border-radius: 9999px; }
+
+    /* Elevation */
+    .shadow-1 { box-shadow: rgba(0, 55, 112, 0.08) 0 1px 3px; }
+    .shadow-2 { box-shadow: rgba(0, 55, 112, 0.08) 0 8px 24px, rgba(0, 55, 112, 0.04) 0 2px 6px; }
+
+    /* Surfaces */
+    .bg-canvas-soft { background-color: #f6f9fc; }
+    .bg-canvas-cream { background-color: #f5e9d4; }
+
+    /* Component classes per DESIGN.md */
+    .btn-primary-pill {
+        border-radius: 9999px;
+        background-color: var(--primary);
+        color: var(--primary-foreground);
+        padding: 8px 16px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1;
+        transition: all 0.2s;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+        border: none;
+        outline: none;
+    }
+    .btn-primary-pill:hover {
+        background-color: rgba(83, 58, 253, 0.9);
+    }
+    .btn-primary-pill:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(117, 111, 253, 0.5);
+    }
+    .btn-secondary {
+        border-radius: 9999px;
+        border: 1px solid var(--primary);
+        background-color: var(--background);
+        color: var(--primary);
+        padding: 8px 16px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1;
+        transition: all 0.2s;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+    }
+    .btn-secondary:hover {
+        background-color: var(--accent);
+    }
+    .btn-on-dark {
+        border-radius: 9999px;
+        background-color: #1c1e54;
+        color: #ffffff;
+        padding: 8px 16px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1;
+        transition: all 0.2s;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+    }
+    .link-on-light {
+        color: var(--primary);
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.4;
+        text-decoration: none;
+    }
+    .link-on-light:hover {
+        text-decoration: underline;
+    }
+    .pill-tag-soft {
+        border-radius: 9999px;
+        background-color: #b9b9f9;
+        color: #4434d4;
+        padding: 4px 8px;
+        font-size: 10px;
+        font-weight: 400;
+        line-height: 1.15;
+        letter-spacing: 0.1px;
+        text-transform: uppercase;
+    }
+    .card-feature-light {
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background-color: var(--background);
+        padding: 32px;
+        box-shadow: rgba(0, 55, 112, 0.08) 0 1px 3px;
+    }
+    .card-cream-band {
+        border-radius: 12px;
+        background-color: #f5e9d4;
+        padding: 32px;
+    }
+    .section-pad {
+        padding-left: 6px;
+        padding-right: 6px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    @media (min-width: 768px) {
+        .section-pad {
+            padding-top: 32px;
+            padding-bottom: 32px;
+        }
+    }
+
+    /* Infinite left scroll for client logos; duplicated list makes -50% seamless */
+    @keyframes marquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+    }
+
+    /* Gradient mesh backdrop (upper third of marketing hero) */
+    .gradient-mesh {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 33vh;
+        z-index: -1;
+        background:
+            radial-gradient(circle at 10% 20%, rgba(245, 233, 212, 0.6) 0%, transparent 40%),
+            radial-gradient(circle at 40% 10%, rgba(250, 164, 105, 0.4) 0%, transparent 45%),
+            radial-gradient(circle at 60% 30%, rgba(200, 160, 255, 0.5) 0%, transparent 50%),
+            radial-gradient(circle at 90% 15%, rgba(83, 58, 253, 0.45) 0%, transparent 55%),
+            radial-gradient(circle at 75% 60%, rgba(234, 34, 97, 0.35) 0%, transparent 45%);
     }
 }

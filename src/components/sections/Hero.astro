@@ -1,31 +1,35 @@
-﻿<section class="relative overflow-hidden">
+﻿---
+import { hero } from "@/data";
+---
+<section class="relative overflow-hidden">
+	<!-- Gradient mesh backdrop per DESIGN.md — cream/orange/lavender/indigo/ruby -->
+	<div class="absolute inset-x-0 top-0 h-[56vh] -z-10 pointer-events-none"
+		style="background:
+			radial-gradient(ellipse at 10% 20%, rgba(245,233,212,0.7) 0%, transparent 45%),
+			radial-gradient(ellipse at 38% 8%,  rgba(250,164,105,0.45) 0%, transparent 45%),
+			radial-gradient(ellipse at 62% 28%, rgba(200,160,255,0.55) 0%, transparent 50%),
+			radial-gradient(ellipse at 88% 12%, rgba(83,58,253,0.5)   0%, transparent 55%),
+			radial-gradient(ellipse at 76% 55%, rgba(234,34,97,0.3)   0%, transparent 45%);">
+	</div>
 	<div class="relative px-6 mx-auto max-w-7xl">
 		<div class="hero-inner min-h-[calc(100svh-var(--navbar-height))] flex flex-col items-start justify-start gap-6 pb-4 pt-0">
 			<div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center w-full">
-				<div class="space-y-3 max-w-lg text-center md:text-left">
-					<span class="inline-flex items-center gap-2 rounded-full border border-[#e3e8ee] bg-white px-3 py-1 text-xs font-semibold text-foreground shadow-sm dark:bg-[#0d253d] dark:border-[#e3e8ee]/30">
-						Engineering Digital Solutions
+				<div class="space-y-5 max-w-lg text-center md:text-left">
+					<span class="pill-tag-soft">
+						{hero.badge}
 					</span>
-					<h1 class="text-5xl font-light tracking-tight text-balance leading-[1.05] text-foreground md:text-6xl lg:text-7xl 2xl:text-8xl">
-						Engineering Digital Solutions That Move Businesses Forward.
+					<h1 class="display-xxl text-balance text-foreground md:text-[64px] lg:text-[72px]">
+						{hero.headline}
 					</h1>
-					<p class="mt-4 text-lg text-muted-foreground leading-relaxed max-w-lg mx-auto md:mx-0">
-						From powerful web platforms and enterprise software to mobile
-						applications, AI-driven solutions, and intelligent automation,
-						Nurenex builds technology that helps businesses move forward.
+					<p class="body-lg text-muted-foreground leading-relaxed max-w-lg mx-auto md:mx-0">
+						{hero.description}
 					</p>
 					<div class="flex flex-col sm:flex-row gap-4 pt-3 justify-center md:justify-start">
-						<a
-							href="/contact"
-							class="inline-flex items-center justify-center rounded-lg border border-transparent bg-primary text-primary-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-primary/90"
-						>
-							Start a Project
+						<a href={hero.primary.href} class="btn-primary-pill px-8 py-3">
+							{hero.primary.label}
 						</a>
-						<a
-							href="/services"
-							class="inline-flex items-center justify-center rounded-lg border border-[var(--border)] bg-background text-foreground px-8 py-3 text-sm font-medium transition-colors hover:bg-accent"
-						>
-							Explore Our Services
+						<a href={hero.secondary.href} class="btn-secondary px-8 py-3">
+							{hero.secondary.label}
 						</a>
 					</div>
 				</div>
@@ -50,7 +54,7 @@
 										</div>
 										<div class="grid grid-cols-3 gap-2">
 											{Array.from({ length: 6 }).map((_, i) => (
-												<div  class="h-10 rounded bg-[#e3e8ee]" />
+												<div class="h-10 rounded bg-[#e3e8ee]" />
 											))}
 										</div>
 									</div>
@@ -69,7 +73,7 @@
 										</div>
 										<div class="grid grid-cols-3 gap-2">
 											{Array.from({ length: 6 }).map((_, i) => (
-												<div  class="h-10 rounded bg-white/10" />
+												<div class="h-10 rounded bg-white/10" />
 											))}
 										</div>
 									</div>
