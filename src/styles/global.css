@@ -163,7 +163,7 @@
 
     /* Component classes per DESIGN.md */
     .btn-primary-pill {
-        border-radius: 9999px;
+        border-radius: 6px;
         background-color: var(--primary);
         color: var(--primary-foreground);
         padding: 8px 16px;
@@ -186,7 +186,7 @@
         box-shadow: 0 0 0 3px rgba(117, 111, 253, 0.5);
     }
     .btn-secondary {
-        border-radius: 9999px;
+        border-radius: 6px;
         border: 1px solid var(--primary);
         background-color: var(--background);
         color: var(--primary);
@@ -204,7 +204,7 @@
         background-color: var(--accent);
     }
     .btn-on-dark {
-        border-radius: 9999px;
+        border-radius: 6px;
         background-color: #1c1e54;
         color: #ffffff;
         padding: 8px 16px;
