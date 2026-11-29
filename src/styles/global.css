@@ -116,7 +116,6 @@
     }
     html {
         @apply font-sans;
-        /* ss01 stylistic set globally, per design system */
         font-feature-settings: "ss01";
     }
 }
@@ -227,16 +226,19 @@
     .link-on-light:hover {
         text-decoration: underline;
     }
-    .pill-tag-soft {
-        border-radius: 9999px;
-        background-color: #b9b9f9;
-        color: #4434d4;
-        padding: 4px 8px;
-        font-size: 10px;
-        font-weight: 400;
-        line-height: 1.15;
-        letter-spacing: 0.1px;
-        text-transform: uppercase;
+ .pill-tag-soft {
+        border-radius: 6px; /* Changed from 9999px to 6px */
+        border: 1px solid var(--primary);
+        color: var(--primary);
+        padding: 4px 10px;
+        font-size: 11px;
+        font-weight: 500;
+        line-height: 1.2;
+        letter-spacing: 0.2px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px; /* Added bottom margin */
     }
     .card-feature-light {
         border-radius: 12px;

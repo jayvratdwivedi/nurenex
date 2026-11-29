@@ -34,55 +34,24 @@ import { hero } from "@/data";
 					</div>
 				</div>
 				<div class="relative flex justify-center">
-					<div class="relative hidden md:block h-[560px] w-full overflow-hidden">
-						<div class="absolute inset-0 bg-gradient-to-b from-[#f5e9d4] via-[#f6f9fc] to-[#ffffff] opacity-60" />
-						<div class="absolute top-1/4 left-1/4 w-[300px] h-[300px] rounded-full bg-indigo-500/20 blur-[120px] mix-blend-screen" />
-						<div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] rounded-full bg-indigo-500/15 blur-[140px] mix-blend-screen" />
-						<div class="relative h-full w-full p-8 md:p-16">
-							<div class="grid grid-cols-2 gap-6 h-full">
-								<div class="col-span-2 md:col-span-1 relative bg-white border border-[#e3e8ee] rounded-xl shadow-sm overflow-hidden">
-									<div class="absolute inset-0 bg-[#0d253d]/5" />
-									<div class="relative p-6 h-full flex flex-col gap-4">
-										<div class="flex items-center gap-2 text-xs font-medium text-muted-foreground uppercase tracking-wider">
-											<div class="w-2 h-2 rounded-full bg-green-400" />
-											<span>API Gateway • us-east-1</span>
-										</div>
-										<div class="flex-1 space-y-2">
-											<div class="h-1 w-3/4 bg-[#e3e8ee] rounded" />
-											<div class="h-1 w-1/2 bg-[#e3e8ee] rounded" />
-											<div class="h-1 w-5/6 bg-[#e3e8ee] rounded" />
-										</div>
-										<div class="grid grid-cols-3 gap-2">
-											{Array.from({ length: 6 }).map((_, i) => (
-												<div class="h-10 rounded bg-[#e3e8ee]" />
-											))}
-										</div>
-									</div>
-								</div>
-								<div class="col-span-2 md:col-span-1 relative bg-[#0d253d] border border-[#e3e8ee]/30 rounded-xl shadow-sm overflow-hidden">
-									<div class="absolute inset-0 bg-white/5" />
-									<div class="relative p-6 h-full flex flex-col gap-4 text-white">
-										<div class="flex items-center gap-2 text-xs font-medium text-indigo-200 uppercase tracking-wider">
-											<div class="w-2 h-2 rounded-full bg-indigo-400" />
-											<span>Worker Queue • processing</span>
-										</div>
-										<div class="flex-1 space-y-2">
-											<div class="h-1 w-4/5 bg-white/10 rounded" />
-											<div class="h-1 w-3/5 bg-white/10 rounded" />
-											<div class="h-1 w-9/10 bg-white/10 rounded" />
-										</div>
-										<div class="grid grid-cols-3 gap-2">
-											{Array.from({ length: 6 }).map((_, i) => (
-												<div class="h-10 rounded bg-white/10" />
-											))}
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
+					<div id="hero-tech" class="hidden md:block h-[560px] w-full overflow-hidden"></div>
 				</div>
 			</div>
 		</div>
 	</div>
+
+	<script>
+		import lottie from "lottie-web";
+
+		const container = document.getElementById('hero-tech');
+		if (container) {
+			lottie.loadAnimation({
+				container: container,
+				renderer: 'svg',
+				loop: true,
+				autoplay: true,
+				path: '/motions/tech.json',
+			});
+		}
+	</script>
 </section>
